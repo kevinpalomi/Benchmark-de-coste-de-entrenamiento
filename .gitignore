@@ -1,0 +1,10 @@
+# Salidas del benchmark: se regeneran con `python benchmark.py`.
+# Los resultados de una corrida real SÍ se commitean a mano (results.csv,
+# results.json, entorno.txt y las dos gráficas), por eso no se ignoran aquí.
+bench.zip
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/

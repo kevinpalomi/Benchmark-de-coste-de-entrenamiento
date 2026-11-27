@@ -1,0 +1,8 @@
+# En Colab torch ya viene instalado con CUDA: no lo reinstales desde aquí.
+torch>=2.4
+transformers>=4.57
+peft>=0.14
+bitsandbytes>=0.45
+accelerate>=0.34
+matplotlib>=3.7
+pandas>=2.0
